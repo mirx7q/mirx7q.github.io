@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио начинающего веб-разработчика: обо мне, навыки и учебные проекты.">
+  <title>Портфолио · начинающий разработчик</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="header" id="top">
+    <a class="logo" href="#top">портфолио</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Меню</span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav" id="site-nav">
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a class="nav-cta" href="#contact">Связаться</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow reveal">веб-разработка · html · css · javascript</p>
+      <h1 class="hero-title">
+        <span class="line"><span>Привет, я</span></span>
+        <span class="line"><span>начинающий</span></span>
+        <span class="line accent"><span>разработчик</span></span>
+      </h1>
+      <p class="hero-lead reveal">
+        Делаю аккуратные интерфейсы и учусь превращать идеи в рабочие страницы.
+        Сейчас собираю первые проекты и оттачиваю вёрстку, анимации и чистый код.
+      </p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#projects">Мои проекты</a>
+        <a class="btn btn-ghost" href="#about">Обо мне</a>
+      </div>
+      <a class="scroll-hint" href="#about">
+        <span>листать</span>
+        <i></i>
+      </a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <p class="kicker">01 — обо мне</p>
+        <h2>Учусь делать сайты, которые приятно открывать</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            Я начинающий разработчик. Мне нравится, когда страница выглядит спокойно,
+            быстро открывается и одинаково удобна на телефоне и на большом экране.
+          </p>
+          <p>
+            Каждый день разбираю HTML, CSS и JavaScript: от семантики и сетки
+            до небольших интерактивных деталей. Этот сайт — живой пример того,
+            как я собираю макет, анимации и адаптив в одном месте.
+          </p>
+          <p>
+            Ищу простые задачи, где можно сделать понятный интерфейс и довести его до конца.
+          </p>
+        </div>
+        <ul class="facts">
+          <li class="reveal">
+            <span>Фокус</span>
+            <strong>Интерфейсы и вёрстка</strong>
+          </li>
+          <li class="reveal">
+            <span>Стек</span>
+            <strong>HTML, CSS, JavaScript</strong>
+          </li>
+          <li class="reveal">
+            <span>Подход</span>
+            <strong>Сначала просто, потом красиво</strong>
+          </li>
+          <li class="reveal">
+            <span>Сейчас</span>
+            <strong>Учебные проекты и практика</strong>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <p class="kicker">02 — навыки</p>
+        <h2>То, чем уже пользуюсь</h2>
+      </div>
+      <div class="skills">
+        <article class="skill reveal">
+          <div class="skill-top">
+            <h3>HTML</h3>
+            <span>структура</span>
+          </div>
+          <p>Семантическая разметка, формы, доступные кнопки и понятная иерархия страницы.</p>
+          <div class="meter" data-level="78"><span></span></div>
+        </article>
+        <article class="skill reveal">
+          <div class="skill-top">
+            <h3>CSS</h3>
+            <span>оформление</span>
+          </div>
+          <p>Сетки, тёмная тема, адаптив и плавные состояния без лишнего визуального шума.</p>
+          <div class="meter" data-level="74"><span></span></div>
+        </article>
+        <article class="skill reveal">
+          <div class="skill-top">
+            <h3>JavaScript</h3>
+            <span>поведение</span>
+          </div>
+          <p>Меню, плавная прокрутка, появление блоков и небольшая логика на странице.</p>
+          <div class="meter" data-level="58"><span></span></div>
+        </article>
+        <article class="skill reveal">
+          <div class="skill-top">
+            <h3>Адаптив</h3>
+            <span>экраны</span>
+          </div>
+          <p>Макеты, которые читаются на телефоне, планшете и десктопе.</p>
+          <div class="meter" data-level="70"><span></span></div>
+        </article>
+        <article class="skill reveal">
+          <div class="skill-top">
+            <h3>Git</h3>
+            <span>версии</span>
+          </div>
+          <p>Сохраняю шаги работы, чтобы можно было вернуться к удачной версии.</p>
+          <div class="meter" data-level="46"><span></span></div>
+        </article>
+        <article class="skill reveal">
+          <div class="skill-top">
+            <h3>Анимации</h3>
+            <span>движение</span>
+          </div>
+          <p>Короткие появления и отклик на наведение, которые не мешают читать.</p>
+          <div class="meter" data-level="62"><span></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <p class="kicker">03 — проекты</p>
+        <h2>Первые работы, которые можно открыть</h2>
+      </div>
+      <div class="projects">
+        <article class="project reveal">
+          <div class="project-index">01</div>
+          <div>
+            <h3>Личная страница</h3>
+            <p>Этот сайт: тёмная тема, плавные появления секций и вёрстка под разные экраны.</p>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <a class="text-link" href="#top">Смотреть наверху</a>
+        </article>
+        <article class="project reveal">
+          <div class="project-index">02</div>
+          <div>
+            <h3>Список задач</h3>
+            <p>Учебный интерфейс: добавить задачу, отметить выполненную и очистить список в браузере.</p>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>LocalStorage</li>
+            </ul>
+          </div>
+          <span class="soon">в работе</span>
+        </article>
+        <article class="project reveal">
+          <div class="project-index">03</div>
+          <div>
+            <h3>Карточка погоды</h3>
+            <p>Небольшой виджет с городом, температурой и состоянием неба — следующая практика с данными.</p>
+            <ul class="tags">
+              <li>API</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+          <span class="soon">идея</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card reveal">
+        <p class="kicker">04 — связь</p>
+        <h2>Если есть небольшая задача — напишите</h2>
+        <p>Могу сверстать страницу, поправить адаптив или собрать простой интерактив на JavaScript.</p>
+        <a class="btn btn-primary" href="mailto:aryehd32@gmail.com">Написать на почту</a>
+    </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Портфолио начинающего разработчика</span>
+    <a href="#top">Наверх</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+    
+      
